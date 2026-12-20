@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="600" viewBox="0 0 1160 600">
+<rect width="1160" height="600" rx="18" fill="#101b2e"/>
+<g font-family="monospace" fill="#65e6c2">
+<text x="44" y="52" font-size="19">DIO AGENT  /  APPSEC</text>
+<text x="44" y="104" font-size="34" fill="white" font-family="sans-serif" font-weight="bold">Testes do login e da documentação</text>
+<text x="44" y="148" font-size="19">python -m unittest discover -s tests -v</text>
+<rect x="40" y="175" width="1080" height="390" rx="10" fill="#071122"/><text x="62" y="214" font-size="18" fill="#d4e4f5">test_referencias_locais (test_projeto.Documentacao.test_referencias_locais) ... ok</text>
+<text x="62" y="242" font-size="18" fill="#d4e4f5">test_registro_e_metadados (test_projeto.Documentacao.test_registro_e_metadados) ... ok</text>
+<text x="62" y="270" font-size="18" fill="#d4e4f5">test_antes_apostrofo_causa_erro_sql (test_projeto.Login.test_antes_apostrofo_causa_erro_sql) ... ok</text>
+<text x="62" y="298" font-size="18" fill="#d4e4f5">test_conta_ausente (test_projeto.Login.test_conta_ausente) ... ok</text>
+<text x="62" y="326" font-size="18" fill="#d4e4f5">test_conta_valida (test_projeto.Login.test_conta_valida) ... ok</text>
+<text x="62" y="354" font-size="18" fill="#d4e4f5">test_depois_apostrofo_preservado (test_projeto.Login.test_depois_apostrofo_preservado) ... ok</text>
+<text x="62" y="382" font-size="18" fill="#d4e4f5">test_senha_errada (test_projeto.Login.test_senha_errada) ... ok</text>
+<text x="62" y="410" font-size="18" fill="#d4e4f5">test_sql_fixo_e_valor_separado (test_projeto.Login.test_sql_fixo_e_valor_separado) ... ok</text>
+<text x="62" y="438" font-size="18" fill="#d4e4f5"></text>
+<text x="62" y="466" font-size="18" fill="#d4e4f5">----------------------------------------------------------------------</text>
+<text x="62" y="494" font-size="18" fill="#d4e4f5">Ran 8 tests in 0.622s</text>
+<text x="62" y="522" font-size="18" fill="#d4e4f5"></text>
+<text x="62" y="550" font-size="18" fill="#65e6c2">OK</text>
+</g></svg>
