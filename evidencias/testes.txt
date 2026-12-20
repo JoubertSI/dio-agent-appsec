@@ -1,0 +1,13 @@
+test_referencias_locais (test_projeto.Documentacao.test_referencias_locais) ... ok
+test_registro_e_metadados (test_projeto.Documentacao.test_registro_e_metadados) ... ok
+test_antes_apostrofo_causa_erro_sql (test_projeto.Login.test_antes_apostrofo_causa_erro_sql) ... ok
+test_conta_ausente (test_projeto.Login.test_conta_ausente) ... ok
+test_conta_valida (test_projeto.Login.test_conta_valida) ... ok
+test_depois_apostrofo_preservado (test_projeto.Login.test_depois_apostrofo_preservado) ... ok
+test_senha_errada (test_projeto.Login.test_senha_errada) ... ok
+test_sql_fixo_e_valor_separado (test_projeto.Login.test_sql_fixo_e_valor_separado) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.622s
+
+OK
