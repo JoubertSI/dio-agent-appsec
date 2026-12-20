@@ -52,7 +52,8 @@ class Documentacao(unittest.TestCase):
         self.assertRegex(cabecalho, r"description: .+")
 
     def test_referencias_locais(self):
-        for arquivo in ("README.md", "skills/vulnerability-analysis/README.md"):
+        for arquivo in ("README.md", "skills/vulnerability-analysis/README.md",
+                        "evidencias/hermes/README.md", "docs/validacao.md"):
             caminho = RAIZ / arquivo
             for link in re.findall(r"\]\(([^)]+)\)", caminho.read_text(encoding="utf8")):
                 if not link.startswith(("https:", "#")):

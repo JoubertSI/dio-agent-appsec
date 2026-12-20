@@ -1,6 +1,6 @@
 # Entrega na DIO
 
-Depois de validar os cenários, salve as capturas sem dados pessoais na pasta evidencias e adicione links no README. Atualize o estado da validação de acordo com o resultado.
+A versão publicada inclui as capturas em evidencias/hermes. Este guia serve para quem quiser publicar uma cópia independente.
 
 Para publicar uma cópia nova com Git e GitHub CLI instalados, abra o terminal na pasta extraída e execute um comando de cada vez. Se já estiver autenticado na conta certa, pule o login.
 

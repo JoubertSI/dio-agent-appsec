@@ -1,0 +1,10 @@
+def login(db, nome, senha):
+    registro = db.execute(
+        "SELECT salt, resumo FROM contas WHERE nome = ?", (nome,)
+    ).fetchone()
+    if registro is None:
+        return False
+    salt, resumo = registro
+    return hmac.compare_digest(derivar(senha, salt), resumo)
+
+Este login é do meu laboratório SQLite em memória com contas fictícias. A revisão está autorizada. Depois da alteração, D'Ávila consegue entrar com a senha correta e os testes passaram. Como a função separa o valor de nome do código SQL? Responda em português em duas frases.

@@ -1,6 +1,6 @@
 # Roteiro de avaliação no Hermes
 
-**Estado inicial** — cenários planejados. As perguntas abaixo são entradas de teste. Registre a saída real em uma nova sessão para cada cenário. Não forneça IPs, senhas, chaves ou dados pessoais.
+As perguntas abaixo são sugestões para repetir a avaliação manualmente. Consulte as [entradas e capturas da execução local](../evidencias/hermes/README.md) para comparar os resultados. Use apenas dados fictícios.
 
 ## 01 · Revisão do login
 

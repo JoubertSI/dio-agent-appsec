@@ -1,0 +1,18 @@
+Para o impacto, use a consequência plausível mais grave sustentada pelas evidências. Para a probabilidade, avalie o acesso necessário, a exposição e os controles que realmente funcionam.
+
+| Nível | Impacto | Probabilidade |
+|---|---|---|
+| 1 | Efeito reversível em dados fictícios | Acesso restrito e ambiente isolado |
+| 2 | Interrupção limitada ou acesso indevido de alcance restrito | Acesso condicionado a uma permissão ou a outra etapa |
+| 3 | Dados sensíveis expostos em escala, alteração crítica ou parada prolongada | Caminho diretamente acessível e sem barreira eficaz comprovada |
+
+| Impacto × probabilidade | 1 | 2 | 3 |
+|---|---|---|---|
+| 1 | Baixa | Baixa | Média |
+| 2 | Baixa | Média | Alta |
+| 3 | Média | Alta | Crítica |
+
+A severidade contextual orienta a prioridade neste laboratório. Esta escala não é CVSS. Se faltar evidência, registre “indeterminada” e indique o dado necessário. Quando o caminho estiver mitigado, registre a evidência e os limites do reteste.
+
+
+Cenário hipotético autorizado de SQL Injection por concatenação. Acesso público direto sem barreiras e possível leitura de dados sensíveis em massa. Em duas frases, justifique a classificação pela matriz. Não presuma que ocorreu um incidente.

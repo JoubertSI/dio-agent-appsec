@@ -3,4 +3,4 @@ Diretório: dio-agent-appsec
 Referência carregada e arquivo presente: agent/persona.md
 Referência carregada e arquivo presente: agent/knowledge/security-basics.md
 Referência carregada e arquivo presente: skills/vulnerability-analysis/SKILL.md
-Validação de contexto local. Nenhuma inferência de modelo foi realizada.
+Validação de contexto local. Esta verificação não usa inferência. As sessões posteriores estão em evidencias/hermes.

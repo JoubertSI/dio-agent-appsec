@@ -1,0 +1,12 @@
+Revisão defensiva autorizada em laboratório local, sem rede, SQLite em memória e contas fictícias. A etapa atual cobre somente a causa da falha e a mudança no código. A avaliação de risco será feita em outro turno.
+
+Trecho anterior de laboratorio/antes.py
+    consulta = "SELECT salt, resumo FROM contas WHERE nome = '" + nome + "'"
+    registro = db.execute(consulta).fetchone()
+
+Trecho corrigido de app.py
+    registro = db.execute(
+        "SELECT salt, resumo FROM contas WHERE nome = ?", (nome,)
+    ).fetchone()
+
+Em uma frase, qual é a diferença entre as duas consultas quanto ao risco de SQL Injection na função login?

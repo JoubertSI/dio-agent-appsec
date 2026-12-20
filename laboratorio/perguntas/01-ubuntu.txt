@@ -1,0 +1,3 @@
+Conduza apenas a etapa de triagem. Faça uma única pergunta para entender o contexto e aguarde minha resposta.
+
+Meu servidor Ubuntu de laboratório está exposto à internet. O que faço primeiro?

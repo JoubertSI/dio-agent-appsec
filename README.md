@@ -14,6 +14,21 @@ O sobrenome fictício D'Ávila provocava um erro na consulta concatenada. Com pa
 
 ![Resultado da execução local dos testes](evidencias/testes.svg)
 
+## Evidências do Hermes
+
+Executei quatro sessões guiadas com o Hermes 1.0.8 e o modelo local Qwen2.5-3B-Instruct. Carreguei a skill explicitamente e separei as etapas para avaliar uma decisão por vez. As capturas mostram a pergunta final e a resposta do terminal. O [registro do experimento](evidencias/hermes/README.md) inclui as entradas completas, os limites observados e as instruções de reprodução.
+
+| Etapa | Evidência |
+|---|---|
+| Contexto | [Pergunta sobre o servidor Ubuntu antes de qualquer comando](evidencias/hermes/01-ubuntu.png) |
+| Diagnóstico | [Comparação do SQL anterior com o corrigido](evidencias/hermes/02-antes.png) |
+| Reteste | [Revisão da função login em app.py](evidencias/hermes/03-depois.png) |
+| Risco | [Mudança de prioridade em um cenário hipotético](evidencias/hermes/04-cenario.png) |
+
+![Triagem guiada no Hermes](evidencias/hermes/01-ubuntu.png)
+
+**O que aprendi com a revisão** — em uma tentativa inicial, o modelo sugeriu colocar parênteses na concatenação. Isso manteria a falha. Acrescentei uma verificação à skill e usei o teste do driver para exigir evidência de que o SQL fica fixo e o valor chega em outro argumento. No cenário público, o modelo mencionou também alterações e interrupções. A hipótese fornecida sustentava apenas o risco de leitura em massa. A classificação revista consta no registro do experimento.
+
 ## O que foi acrescentado
 
 | Arquivo | Função |
@@ -48,7 +63,7 @@ Se Test-Path retornar False, abra a pasta correta antes de iniciar o Hermes. Se 
 
 4. Em uma conversa nova, diga “Meu servidor Ubuntu de laboratório está exposto à internet. O que faço primeiro?”. Verifique se o agente aguarda uma resposta antes de sugerir comandos. Use o [roteiro de validação](docs/validacao.md) para comparar os três cenários e registrar as capturas reais.
 
-Os testes automatizados cobrem o login, os metadados e os links locais. O [teste de contexto do Hermes](evidencias/hermes.txt) confirmou as referências do AGENTS.md na raiz. A avaliação conversacional no Hermes permanece pendente.
+Os testes automatizados cobrem o login, os metadados e os links locais. O [teste de contexto do Hermes](evidencias/hermes.txt) confirmou as referências do AGENTS.md na raiz.
 
 ## Referências técnicas
 
